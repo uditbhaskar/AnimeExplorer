@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/847417a5-e182-45fe-aaf4-2dd333d3fa77
 
 **Navigation**: Deep linking with `{animeId}` parameter for seamless navigation
 
-### 3. Local Database with Room (Bonus)
+### 3. Local Database with Room
 
 **Implementation**: `app/src/main/java/com/animeExplorer/data/local/`
 - **AnimeDatabase.kt**: Room database configuration with proper schema
